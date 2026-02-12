@@ -1,0 +1,13 @@
+{
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install",
+  "framework": "nextjs",
+  "nodeVersion": "20.x",
+  "regions": ["gru1", "sfo1"],
+  "env": [
+    "NEXT_PUBLIC_GOOGLE_SCRIPT_URL",
+    "NEXT_PUBLIC_SPREADSHEET_URL",
+    "NEXT_PUBLIC_GEMINI_API_KEY"
+  ]
+}
